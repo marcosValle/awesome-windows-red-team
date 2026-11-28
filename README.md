@@ -190,6 +190,7 @@
 
 ## Tools
  
+* [Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
 * [Mimikatz](https://github.com/gentilkiwi/mimikatz)
 * [BloodHound](https://github.com/BloodHoundAD/BloodHound)
 * [Empire](https://github.com/EmpireProject/Empire)
