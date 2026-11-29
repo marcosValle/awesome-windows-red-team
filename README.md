@@ -49,6 +49,7 @@
 * [Powershell for Pentesters - Pentester Academy](https://www.pentesteracademy.com/course?id=21)
 * [WMI Attacks and Defense - Pentester Academy](https://www.pentesteracademy.com/course?id=34)
 * [Windows Red Team Lab - Pentester Academy](https://www.pentesteracademy.com/redteamlab)
+* [ExplainTheHack Active Directory Foundations](https://explainthehack.com/tracks/active-directory-foundations) - Free six-lesson track on AD structure, Kerberos, NTLM, ACLs, Group Policy and domain trusts.
 
 ## System Architecture
 
